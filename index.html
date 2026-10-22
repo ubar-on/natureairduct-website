@@ -18,6 +18,7 @@
     gtag('js', new Date());
     gtag('config', 'G-JGC92F80TL');
     gtag('config', 'AW-981539480');
+    gtag('config', 'AW-18528254463');
   </script>
   <!-- Meta Pixel -->
   <script>
@@ -899,6 +900,7 @@
           if (data.success) {
             gtag('event', 'generate_lead', { event_category: 'form', event_label: 'contact_form' });
             gtag('event', 'conversion', { 'send_to': 'AW-981539480/XMryCKCZgwgQmLWE1AM', 'value': 1.0, 'currency': 'USD' });
+            gtag('event', 'conversion', { 'send_to': 'AW-18528254463/sPBNCMHMp6QdEP_z-oJF', 'value': 90.0, 'currency': 'USD' });
             window.fbq?.('track', 'Lead');
             contactForm.classList.add('hidden');
             contactSuccess.classList.remove('hidden');
@@ -919,6 +921,7 @@
     document.querySelectorAll('a[href^="tel:"]').forEach(el => {
       el.addEventListener('click', () => {
         gtag('event', 'phone_call', { event_category: 'engagement', event_label: 'tel_link' });
+        gtag('event', 'conversion', { 'send_to': 'AW-18528254463/jQeSCL7Mp6QdEP_z-oJF', 'value': 60.0, 'currency': 'USD' });
         window.fbq?.('track', 'Contact');
       });
     });
