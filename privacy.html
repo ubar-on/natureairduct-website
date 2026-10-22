@@ -185,7 +185,7 @@
             <p><strong>Email:</strong> <a href="mailto:info@natureairduct.com" class="text-brand-green hover:underline">info@natureairduct.com</a></p>
             <p><strong>Phone:</strong> <a href="tel:+15715541525" class="text-brand-green hover:underline">(571) 554-1525</a></p>
             <p><strong>Address:</strong> 11921 Freedom Dr Ste 550, Reston, VA 20190</p>
-            <p><strong>Hours:</strong> Mon – Sun, 8 AM – 8 PM</p>
+            <p><strong>Hours:</strong> Mon – Sun, 8 AM – 6 PM</p>
           </div>
         </section>
 
@@ -221,7 +221,7 @@
             <a href="tel:+15715541525" class="hover:text-white spring-transition focus-ring rounded">(571) 554-1525</a>
             <a href="mailto:info@natureairduct.com" class="hover:text-white spring-transition focus-ring rounded">info@natureairduct.com</a>
             <p>11921 Freedom Dr Ste 550, Reston, VA 20190</p>
-            <p>Mon – Sun, 8 AM – 8 PM</p>
+            <p>Mon – Sun, 8 AM – 6 PM</p>
           </div>
         </div>
 
@@ -242,6 +242,15 @@
   </footer>
 
   <script>
+    // Phone click tracking
+    document.querySelectorAll('a[href^="tel:"]').forEach(el => {
+      el.addEventListener('click', () => {
+        gtag('event', 'phone_call', { event_category: 'engagement', event_label: 'tel_link' });
+        gtag('event', 'conversion', { 'send_to': 'AW-18528254463/jQeSCL7Mp6QdEP_z-oJF', 'value': 60.0, 'currency': 'USD' });
+        window.fbq?.('track', 'Contact');
+      });
+    });
+
     // Smooth scroll for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function(e) {
